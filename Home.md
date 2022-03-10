@@ -11,7 +11,7 @@ Sommaire:
 
 
 ***
-#kit
+# kit
 
 Construisez votre voiture robot ! A partir d'un kit de montage, vous assemblez une voiture intelligente
 
