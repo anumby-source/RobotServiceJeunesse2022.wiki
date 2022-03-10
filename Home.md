@@ -1,5 +1,18 @@
 Welcome to the RobotServiceJeunesse2022 wiki!
 
+Sommaire:
+
+1. [Projet](#kit)
+1. [Connectique](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki/Connectique-des-capteurs)
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Développement Python sur K210](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+
+***
+#kit
+
 Construisez votre voiture robot ! A partir d'un kit de montage, vous assemblez une voiture intelligente
 
 Vous construisez une voiture-robot avec des cellules solaires ou un détecteur à ultrason. Nous vous aidons à réaliser vos projets
