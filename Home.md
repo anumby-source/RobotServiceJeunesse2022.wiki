@@ -12,6 +12,9 @@ Sommaire:
 
 
 ***
+Robot construit avec le soutien du Service Jeunesse de Bures Projet 2022
+![bures](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/bures.png)
+
 # kit
 
 Construisez votre voiture robot ! A partir d'un kit de montage, vous assemblez une voiture intelligente
