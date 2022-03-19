@@ -10,10 +10,8 @@ Sommaire:
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
-
 ***
-Robot construit avec le soutien du Service Jeunesse de Bures Projet 2022
-![bures](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/bures.png)
+anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) Ateliers Numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
 
 # kit
 
@@ -26,3 +24,6 @@ voiture avec guidage par ultrason
 voiture avec 2 cellules orientées vers la route ou vers l'avant pour suivre un rayon de soleil
 
 Voir le projet complet sur [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)
+
+Robot construit avec le soutien du Service Jeunesse de Bures Projet 2022
+![bures](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/bures.png)
