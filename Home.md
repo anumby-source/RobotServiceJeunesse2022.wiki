@@ -15,7 +15,7 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 
 # kit
 
-Kit de montage du Robot Service Jeunesse 2022 
+Le kit de montage du Robot Service Jeunesse 2022 fait partie des développements de voiture-robot multifonction anumby
 
 Construisez votre voiture robot ! A partir d'un kit de montage, vous assemblez une voiture intelligente
 
