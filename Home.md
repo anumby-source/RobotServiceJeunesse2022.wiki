@@ -29,6 +29,10 @@ Vous construisez une voiture-robot avec des cellules solaires ou un détecteur �
 
 Les 2 cellules solaires sont orientées vers la route ou vers l'avant pour suivre un rayon de soleil. Un modèle a été réalisé lors du festival de solidarité 2021 à Orsay pour [Festisol](https://github.com/arnaudrco/festisol/wiki)
 
+robot pour suivre les rayons du soleil 
+
+![robot-soleil](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/robot-soleil.png)
+
 Voir le projet complet sur [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)
 
 Robot construit avec le soutien du Service Jeunesse de Bures Projet 2022
