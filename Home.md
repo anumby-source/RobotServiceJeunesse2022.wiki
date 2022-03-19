@@ -2,7 +2,7 @@ Welcome to the RobotServiceJeunesse2022 wiki!
 
 Sommaire:
 
-1. [Kit de montage](#kit)
+1. [Kit de montage 2022](#kit)
 1. [Connectique](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki/Connectique-des-capteurs)
 1. [Electronique du kit](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
@@ -14,6 +14,8 @@ Sommaire:
 anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) Ateliers Numériques : [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
 
 # kit
+
+Kit de montage du Robot Service Jeunesse 2022 
 
 Construisez votre voiture robot ! A partir d'un kit de montage, vous assemblez une voiture intelligente
 
