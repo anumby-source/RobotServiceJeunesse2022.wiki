@@ -37,5 +37,5 @@ robot pour suivre les rayons du soleil
 
 Voir le projet complet sur [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)
 
-Robot construit avec le soutien du Service Jeunesse de Bures Projet 2022
+Robot construit avec le soutien du Service Jeunesse de Bures sur Yvette Projet 2022
 ![bures](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/bures.png)
