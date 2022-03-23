@@ -10,7 +10,7 @@ horizontal orange pour solaire
 
 ![detrompeur](https://github.com/anumby-source/developpement-voiture/blob/main/detrompeur.png)
 
-Avec des connecteurs de récupération et un pistolet à colle on peut aussi tout réaliser soi-même :
+Avec des connecteurs de récupération et un pistolet à colle on peut tout réaliser soi-même :
 
 ![connecteur](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/connecteur.png)
 
