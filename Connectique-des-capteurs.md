@@ -1,3 +1,4 @@
+# les connecteurs
 
 connecteur 2x4 avec un détrompeur sur la deuxième ligne
 
@@ -12,6 +13,8 @@ horizontal orange pour solaire
 Avec des connecteurs de récupération et un pistolet à colle on peut aussi tout réaliser soi-même :
 
 ![connecteur](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/connecteur.png)
+
+# une balance solaire
 
 Pour la voiture guidée par le soleil, nous réalisons un pont diviseur avec 2 résistances R1 et R2
 
