@@ -28,4 +28,7 @@ Nous relions les 2 cellules solaires en sens inverse l'une de l'autre pour faire
 
 C'est amusant : nous avons une tension qui est positive ou négative si une cellule est plus éclairée que l'autre. Il ne reste plus qu'a relier la balance sur l'entrée analogique d'un côté et de l'autre sur notre diviseur de tension
 
+![solaire](https://github.com/anumby-source/developpement-voiture/blob/main/solaire.png)
+Voilà, notre capteur solaire est monté !
+
 Suite dans [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
