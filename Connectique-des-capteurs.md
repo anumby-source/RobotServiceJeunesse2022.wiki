@@ -13,4 +13,10 @@ Avec des connecteurs de récupération et un pistolet à colle on peut aussi tou
 
 ![connecteur](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/connecteur.png)
 
+Pour la voiture guidée par le soleil, nous réalisons un pont diviseur avec 2 résistances R1 et R2
+
+![pont](https://github.com/arnaudrco/exemples/blob/main/pont.png)
+
+Avec 2 résistances égales R1 = R2, la sortie de tension est V/2
+
 Suite dans [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
