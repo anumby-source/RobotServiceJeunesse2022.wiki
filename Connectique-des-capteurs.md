@@ -20,7 +20,7 @@ Pour la voiture guidée par le soleil, nous réalisons un pont diviseur avec 2 r
 
 ![pont](https://github.com/arnaudrco/exemples/blob/main/pont.png)
 
-Avec 2 résistances égales R1 = R2, la sortie de tension est V/2
+Avec 2 résistances égales R1 = R2, la sortie de tension est VOUT = VIN / 2
 
 Nous relions les 2 cellules solaires en sens inverse l'une de l'autre pour faire une balance de tension : le + de l'une avec le - de l'autre. C'est étrange ? 
 
