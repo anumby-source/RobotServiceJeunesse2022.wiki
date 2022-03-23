@@ -14,6 +14,12 @@ Avec des connecteurs de récupération et un pistolet à colle on peut tout réa
 
 ![connecteur](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/connecteur.png)
 
+# capteur ultrason 
+
+Le capteur ultrason est connecté à D5 et D6
+
+![sr04](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/sr04.png)
+
 # une balance solaire
 
 Pour la voiture guidée par le soleil, nous réalisons un pont diviseur avec 2 résistances R1 et R2
