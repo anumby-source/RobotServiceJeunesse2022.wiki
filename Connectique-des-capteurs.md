@@ -16,7 +16,7 @@ Avec des connecteurs de récupération et un pistolet à colle on peut tout réa
 
 # capteur ultrason 
 
-Le capteur ultrason est connecté à D5 (fil vert) et D6 (fil jaune), GND (fil noir) et VCC ou 3V (fil rouge)
+Le capteur ultrason est connecté à D5 (fil vert) et D6 (fil jaune), GND (fil noir) et 3V (fil rouge). Si l'alimentation est sur prise USB, le capteur peut venir se brancher sur VCC
 
 ![sr04](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/sr04.png)
 
