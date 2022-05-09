@@ -34,6 +34,8 @@ Pour le montage, la PIN D-IN de la LED est placée sur l'entrée TRIGGER du capt
 
 ![neo](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/D%C3%A9tecteur%20de%20collisions/neo.png)
 
+amusez-vous à faire le montage avec le [code](https://github.com/anumby-source/RobotServiceJeunesse2022/tree/main/D%C3%A9tecteur%20de%20collisions/neo)
+
 # une balance solaire
 
 Pour la voiture guidée par le soleil, nous réalisons un pont diviseur avec 2 résistances R1 et R2
