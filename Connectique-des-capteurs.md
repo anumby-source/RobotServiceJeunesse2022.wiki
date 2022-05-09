@@ -28,9 +28,9 @@ Le capteur ultrason va allumer une led multicolore
 - Verte  si distance > 40 cm
 - la couleur va changer du jaune, blanc au bleu pour les positions intermédiaires
 
-Pour cela, la PIN D-IN de la LED est placée sur l'entrée TRIGGER du capteur ultrason
-
 ![neo-robot](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/D%C3%A9tecteur%20de%20collisions/neo-robot.png)
+
+Pour le montage, la PIN D-IN de la LED est placée sur l'entrée TRIGGER du capteur ultrason
 
 ![neo](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/D%C3%A9tecteur%20de%20collisions/neo.png)
 
