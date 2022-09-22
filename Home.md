@@ -1,6 +1,5 @@
 Welcome to the RobotServiceJeunesse2022 wiki!
 
-# CROUSmicro-python
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
 Sommaire:
@@ -17,11 +16,11 @@ Sommaire:
 ***
 anumby : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [jouets](https://github.com/anumby-source/jouets/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) arnaudrco : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [visio](https://github.com/arnaudrco/visio/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) Ateliers Numériques : [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/)
 
-Réalisation d'une voiture ANUMBY
+Réalisation d'une voiture ANUMBY pendant l'atelier Service Jeunesse 2022
 
 ![image](https://user-images.githubusercontent.com/90700891/191744861-12926075-971f-406c-8ac1-2026b7de0b13.png)
 
-Ensemble des voitures sur la piste
+Les voitures sur la piste
 
 ![image](https://user-images.githubusercontent.com/90700891/191745283-c63f1469-9b09-429a-aab2-c21f0a1ef3aa.png)
 
