@@ -28,7 +28,7 @@ Les voitures sur la piste
 
 Les participants
 
-![image](https://user-images.githubusercontent.com/90700891/191748474-484d2a4e-0138-4c27-8266-1cd12e92eb94.png)
+![image](https://user-images.githubusercontent.com/90700891/191748636-5b65e42f-4655-41ab-8378-f3a2a887e0f1.png)
 
 
 # kit
