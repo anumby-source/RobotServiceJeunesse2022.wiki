@@ -19,6 +19,8 @@ anumby : [developpement-voiture](https://github.com/anumby-source/developpement-
 Réalisation d'une voiture ANUMBY pendant l'atelier Service Jeunesse 2022
 
 ![image](https://user-images.githubusercontent.com/90700891/191744861-12926075-971f-406c-8ac1-2026b7de0b13.png)
+![image](https://user-images.githubusercontent.com/90700891/191747197-9019a209-fc12-4b87-90f4-37ecb0ebc249.png)
+
 
 Les voitures sur la piste
 
