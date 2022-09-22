@@ -26,6 +26,11 @@ Les voitures sur la piste
 
 ![image](https://user-images.githubusercontent.com/90700891/191745283-c63f1469-9b09-429a-aab2-c21f0a1ef3aa.png)
 
+Les participants
+
+![image](https://user-images.githubusercontent.com/90700891/191748474-484d2a4e-0138-4c27-8266-1cd12e92eb94.png)
+
+
 # kit
 
 Le kit de montage du Robot Service Jeunesse 2022 fait partie des développements de voiture-robot multifonction du [Projet Anumby](https://github.com/anumby-source/developpement-voiture/wiki#developpement-voiture). Construisez votre voiture robot ! A partir d'un kit de montage, vous assemblez une voiture intelligente. Vous construisez une voiture-robot avec des cellules solaires ou un détecteur à ultrason. Nous vous aidons à réaliser vos projets
