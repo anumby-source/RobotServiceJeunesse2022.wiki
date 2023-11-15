@@ -73,4 +73,8 @@ C'est amusant : nous avons une tension qui est positive ou négative si une cell
 
 Voilà, notre capteur solaire est monté ! Il ne reste plus qu'à le positionner sur le bouchon vers l'avant ou en bas. Bonne route !
 
+# références et codes
+
+Code pour réaliser une voiture multicouleur [ICI](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/auto-test-multicouleur.ino)
+
 Suite dans [électronique-de-voiture](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
