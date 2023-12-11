@@ -17,8 +17,6 @@ Site Anumby [ici](https://www.anumby.org/micropython-sur-esp/) Environnement IA 
 
 # les connecteurs
 
-Le logiciel auto test des capteurs est [ici](https://github.com/anumby-source/RobotServiceJeunesse2022/tree/main/code/auto-test-multicouleur)
-
 connecteur 2x4 avec un détrompeur sur la deuxième ligne
 
 Pour connecter
